@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciberataques - CyberSystem Aserrí</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <a href="{{ url_for('index') }}" class="btn-back">← Volver al inicio</a>
+            <h1>🖥️ CyberSystem Aserrí</h1>
+        </div>
+    </header>
+
+    <main>
+        <article class="pagina-detalle">
+            <div class="detalle-header" style="background: {{ item.color }};">
+                <span class="detalle-icono">{{ item.icono }}</span>
+                <h1>{{ item.titulo }}</h1>
+                <p class="detalle-subtitulo">Tema 4 de 10</p>
+            </div>
+            
+            <div class="detalle-contenido">
+                <p>Un ciberataque es un esfuerzo deliberado y organizado por parte de individuos o grupos para explotar las vulnerabilidades de los sistemas informáticos, redes o dispositivos móviles. Estos ataques pueden ir dirigidos a grandes corporaciones, pero con mucha frecuencia afectan a usuarios comunes con el objetivo de robar dinero, identidades o recursos tecnológicos. Los ciberdelincuentes utilizan técnicas cada vez más sofisticadas para engañar a sus víctimas y acceder a información sensible.</p>
+
+                <p>El método más frecuente dirigido a usuarios particulares es el Phishing, que consiste en el envío de correos electrónicos o mensajes de texto falsos que imitan a tu banco o proveedor de servicios. Estos mensajes suelen alarmar al usuario con avisos de "cuenta bloqueada" o "movimiento sospechoso" para obligarlo a hacer clic en un enlace que robará sus datos de acceso. También existen variantes como el Spear Phishing, que está dirigido a personas específicas con mensajes personalizados.</p>
+
+                <p>Otros ataques comunes incluyen el "Man-in-the-Middle" (Hombre en el medio), donde un atacante intercepta la comunicación entre tu dispositivo y el sitio web que visitas, usualmente a través de redes Wi-Fi públicas y sin contraseña. Por ello, realizar transacciones bancarias o comerciales conectado a redes públicas representa un altísimo riesgo. La mejor defensa es usar conexiones VPN, verificar siempre los certificados SSL y mantener tus dispositivos actualizados.</p>
+
+                <div class="consejos-container">
+                    <h3>💡 Consejos clave:</h3>
+                    <ul>
+                        {% for consejo in item.consejos %}
+                        <li>{{ consejo }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            </div>
+
+            <div class="detalle-footer">
+                <a href="{{ url_for('index') }}" class="btn-back-large">← Volver al menú principal</a>
+                <div class="detalle-meta">
+                    <span>📌 Tema 4 de 10</span>
+                    <span>🔒 CyberSystem Aserrí</span>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2026 CyberSystem Aserrí - Manténgase seguro en la red</p>
+        <div class="footer-links">
+            <span>🔐 Protege tus datos</span>
+            <span>🛡️ Navega seguro</span>
+            <span>💡 Conoce los riesgos</span>
+        </div>
+    </footer>
+</body>
+</html>

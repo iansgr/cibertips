@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSystem Aserrí - Centro de Ciberseguridad</title>
+    <meta name="description" content="Centro de información de ciberseguridad con 10 temas esenciales para proteger tus datos">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖥️</text></svg>">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="header-brand">
+                <h1>🖥️ CyberSystem Aserrí</h1>
+                <p class="subtitle">Centro de Información de Ciberseguridad</p>
+            </div>
+            <div class="header-stats">
+                <span>📊 10 temas de seguridad</span>
+                <span>🔒 Protege tu información</span>
+                <span>🛡️ Navega seguro</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Barra de búsqueda (será insertada por JavaScript) -->
+        <div id="search-container"></div>
+
+        <section class="menu-grid">
+            <!-- Tarjeta 1: Contraseñas seguras -->
+            <div class="menu-card" style="border-color: #e74c3c;" data-tags="contraseña seguridad clave password">
+                <div class="card-header" style="background: #e74c3c;">
+                    <span class="icon">🔐</span>
+                    <h2>Contraseñas seguras</h2>
+                    <span class="card-number">01</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        Las contraseñas son la primera línea de defensa para tus cuentas bancarias, correos y redes sociales. Una contraseña segura no debe contener información personal obvia...
+                    </div>
+                    <a href="{{ url_for('pagina1') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2: Antivirus -->
+            <div class="menu-card" style="border-color: #3498db;" data-tags="antivirus virus protección malware seguridad">
+                <div class="card-header" style="background: #3498db;">
+                    <span class="icon">🛡️</span>
+                    <h2>Antivirus</h2>
+                    <span class="card-number">02</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        Un software antivirus es una herramienta esencial diseñada para detectar, bloquear y eliminar programas maliciosos antes de que causen daños...
+                    </div>
+                    <a href="{{ url_for('pagina2') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 3: Tipos de malware -->
+            <div class="menu-card" style="border-color: #2c3e50;" data-tags="malware virus troyano ransomware spyware">
+                <div class="card-header" style="background: #2c3e50;">
+                    <span class="icon">💀</span>
+                    <h2>Tipos de malware</h2>
+                    <span class="card-number">03</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        El término "malware" proviene de la unión de las palabras "malicious software" (software malicioso) y engloba a cualquier programa diseñado para infiltrarse...
+                    </div>
+                    <a href="{{ url_for('pagina3') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 4: Ciberataques -->
+            <div class="menu-card" style="border-color: #e67e22;" data-tags="ciberataque phishing hacking ataque seguridad">
+                <div class="card-header" style="background: #e67e22;">
+                    <span class="icon">🎯</span>
+                    <h2>Ciberataques</h2>
+                    <span class="card-number">04</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        Un ciberataque es un esfuerzo deliberado y organizado por parte de individuos o grupos para explotar las vulnerabilidades de los sistemas informáticos...
+                    </div>
+                    <a href="{{ url_for('pagina4') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 5: Ingeniería Social -->
+            <div class="menu-card" style="border-color: #9b59b6;" data-tags="ingeniería social engaño phishing manipulación">
+                <div class="card-header" style="background: #9b59b6;">
+                    <span class="icon">🎣</span>
+                    <h2>Ingeniería Social</h2>
+                    <span class="card-number">05</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        El hackeo de usuarios raramente ocurre por fallos mágicos en los sistemas de las computadoras; en la mayoría de los casos, se logra mediante la ingeniería social...
+                    </div>
+                    <a href="{{ url_for('pagina5') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 6: Brechas de seguridad -->
+            <div class="menu-card" style="border-color: #d35400;" data-tags="brecha seguridad filtración datos hackeo">
+                <div class="card-header" style="background: #d35400;">
+                    <span class="icon">🔓</span>
+                    <h2>Brechas de seguridad</h2>
+                    <span class="card-number">06</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        Una brecha de seguridad ocurre cuando un atacante logra evadir las defensas de una empresa o plataforma digital y accede de forma ilegal a sus bases de datos...
+                    </div>
+                    <a href="{{ url_for('pagina6') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 7: Tips de ciberseguridad -->
+            <div class="menu-card" style="border-color: #f1c40f;" data-tags="tips consejos seguridad protección">
+                <div class="card-header" style="background: #f1c40f;">
+                    <span class="icon">💡</span>
+                    <h2>Tips de ciberseguridad</h2>
+                    <span class="card-number">07</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        La regla más importante para proteger tus computadoras y celulares es mantener el sistema operativo y todas las aplicaciones estrictamente actualizados...
+                    </div>
+                    <a href="{{ url_for('pagina7') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 8: Firewall y protección de red -->
+            <div class="menu-card" style="border-color: #e74c3c;" data-tags="firewall red wifi protección seguridad">
+                <div class="card-header" style="background: #e74c3c;">
+                    <span class="icon">🔥</span>
+                    <h2>Firewall y protección de red</h2>
+                    <span class="card-number">08</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        Un firewall (cortafuegos) es un sistema de seguridad que actúa como una barrera entre tu red interna (tu casa u oficina) y el mundo exterior (internet)...
+                    </div>
+                    <a href="{{ url_for('pagina8') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 9: Privacidad en redes sociales -->
+            <div class="menu-card" style="border-color: #2ecc71;" data-tags="privacidad redes sociales facebook instagram">
+                <div class="card-header" style="background: #2ecc71;">
+                    <span class="icon">📱</span>
+                    <h2>Privacidad en redes sociales</h2>
+                    <span class="card-number">09</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        Las redes sociales son una de las principales fuentes de información que los cibercriminales utilizan para planificar ataques de ingeniería social...
+                    </div>
+                    <a href="{{ url_for('pagina9') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tarjeta 10: Deep Web y Dark Web -->
+            <div class="menu-card" style="border-color: #34495e;" data-tags="deep web dark web tor anonimato">
+                <div class="card-header" style="background: #34495e;">
+                    <span class="icon">🌐</span>
+                    <h2>Deep Web y Dark Web</h2>
+                    <span class="card-number">10</span>
+                </div>
+                <div class="card-content">
+                    <div class="content-preview">
+                        La Deep Web (Web Profunda) es la parte de internet que no está indexada por los motores de búsqueda convencionales como Google o Bing...
+                    </div>
+                    <a href="{{ url_for('pagina10') }}" class="btn-read-more">
+                        Leer más →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de estadísticas -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">Temas de seguridad</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">🔒</span>
+                    <span class="stat-label">Protege tus datos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">🛡️</span>
+                    <span class="stat-label">Navega seguro</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">💡</span>
+                    <span class="stat-label">Aprende gratis</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 CyberSystem Aserrí - Manténgase seguro en la red</p>
+            <div class="footer-links">
+                <span>🔐 Protege tus datos</span>
+                <span>🛡️ Navega seguro</span>
+                <span>💡 Conoce los riesgos</span>
+                <span>📚 10 temas esenciales</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

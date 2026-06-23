@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de malware - CyberSystem Aserrí</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <a href="{{ url_for('index') }}" class="btn-back">← Volver al inicio</a>
+            <h1>🖥️ CyberSystem Aserrí</h1>
+        </div>
+    </header>
+
+    <main>
+        <article class="pagina-detalle">
+            <div class="detalle-header" style="background: {{ item.color }};">
+                <span class="detalle-icono">{{ item.icono }}</span>
+                <h1>{{ item.titulo }}</h1>
+                <p class="detalle-subtitulo">Tema 3 de 10</p>
+            </div>
+            
+            <div class="detalle-contenido">
+                <p>El término "malware" proviene de la unión de las palabras "malicious software" (software malicioso) y engloba a cualquier programa diseñado para infiltrarse y dañar un dispositivo sin el consentimiento del usuario. No todos los códigos dañinos actúan igual; algunos buscan destruir archivos, mientras que otros prefieren mantenerse ocultos para espiar tus actividades cotidianas. La clasificación del malware es amplia y cada tipo tiene características específicas.</p>
+
+                <p>Entre los tipos más comunes se encuentran los virus y gusanos, que se propagan infectando archivos o redes; los troyanos, que se disfrazan de programas legítimos para abrir una puerta trasera a los atacantes; y el spyware, diseñado exclusivamente para robar información confidencial, como los datos que tecleas al entrar a la banca en línea. También existen los adware que muestran publicidad no deseada y los rootkits que se ocultan profundamente en el sistema.</p>
+
+                <p>Una de las amenazas más peligrosas de la actualidad es el ransomware. Este malware secuestra los archivos de tu computadora o celular cifrándolos por completo, y luego muestra una pantalla donde los criminales exigen el pago de un rescate en dinero o criptomonedas para devolverte el acceso, algo que nunca se debe pagar ya que no garantiza la recuperación. La mejor defensa contra el ransomware es tener copias de seguridad actualizadas y usar soluciones de seguridad robustas.</p>
+
+                <div class="consejos-container">
+                    <h3>💡 Consejos clave:</h3>
+                    <ul>
+                        {% for consejo in item.consejos %}
+                        <li>{{ consejo }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            </div>
+
+            <div class="detalle-footer">
+                <a href="{{ url_for('index') }}" class="btn-back-large">← Volver al menú principal</a>
+                <div class="detalle-meta">
+                    <span>📌 Tema 3 de 10</span>
+                    <span>🔒 CyberSystem Aserrí</span>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2026 CyberSystem Aserrí - Manténgase seguro en la red</p>
+        <div class="footer-links">
+            <span>🔐 Protege tus datos</span>
+            <span>🛡️ Navega seguro</span>
+            <span>💡 Conoce los riesgos</span>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antivirus - CyberSystem Aserrí</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <a href="{{ url_for('index') }}" class="btn-back">← Volver al inicio</a>
+            <h1>🖥️ CyberSystem Aserrí</h1>
+        </div>
+    </header>
+
+    <main>
+        <article class="pagina-detalle">
+            <div class="detalle-header" style="background: {{ item.color }};">
+                <span class="detalle-icono">{{ item.icono }}</span>
+                <h1>{{ item.titulo }}</h1>
+                <p class="detalle-subtitulo">Tema 2 de 10</p>
+            </div>
+            
+            <div class="detalle-contenido">
+                <p>Un software antivirus es una herramienta esencial diseñada para detectar, bloquear y eliminar programas maliciosos antes de que causen daños en tu computadora o teléfono celular. Los antivirus modernos no solo buscan virus tradicionales, sino que también te protegen contra amenazas más complejas en tiempo real mientras navegas por internet o descargas archivos. Utilizan tecnologías como el análisis heurístico y el aprendizaje automático para identificar comportamientos sospechosos.</p>
+
+                <p>Estos programas funcionan comparando el código de los archivos de tu sistema con una base de datos de amenazas conocidas, y también mediante el análisis heurístico, que detecta comportamientos sospechosos de aplicaciones desconocidas. En los teléfonos móviles, un buen antivirus puede alertarte sobre aplicaciones que intentan acceder a tus datos privados o rastrear tu ubicación de forma indebida. Las soluciones premium suelen incluir protección contra phishing y ransomware.</p>
+
+                <p>Es vital comprender que un antivirus solo es efectivo si se mantiene constantemente actualizado, ya que los cibercriminales crean miles de amenazas nuevas cada día. Además de tenerlo activo, el usuario debe realizar análisis completos del sistema periódicamente y evitar desactivarlo, incluso si un programa descargado de internet se lo solicita. Recuerda que el antivirus es una capa de seguridad, no la única, y debe combinarse con buenos hábitos de navegación.</p>
+
+                <div class="consejos-container">
+                    <h3>💡 Consejos clave:</h3>
+                    <ul>
+                        {% for consejo in item.consejos %}
+                        <li>{{ consejo }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            </div>
+
+            <div class="detalle-footer">
+                <a href="{{ url_for('index') }}" class="btn-back-large">← Volver al menú principal</a>
+                <div class="detalle-meta">
+                    <span>📌 Tema 2 de 10</span>
+                    <span>🔒 CyberSystem Aserrí</span>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2026 CyberSystem Aserrí - Manténgase seguro en la red</p>
+        <div class="footer-links">
+            <span>🔐 Protege tus datos</span>
+            <span>🛡️ Navega seguro</span>
+            <span>💡 Conoce los riesgos</span>
+        </div>
+    </footer>
+</body>
+</html>
